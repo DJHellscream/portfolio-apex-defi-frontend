@@ -1,0 +1,162 @@
+.custom-connect-button {
+    background-color: transparent !important;
+    background-image: url('/images/wallet2.svg') !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    color: gray !important;
+    text-align: center;
+    min-height: 0px !important;
+    min-width: 0px !important;
+    height: 24px !important;
+    width: 24px !important;
+    display: flex !important;
+    position: relative !important; /* Allow for dot positioning */
+}
+
+/* Style for the connection status dot */
+.connection-dot {
+    position: absolute;
+    top: -1px;
+    right: -8px;
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+/* Green when connected */
+.wallet-connected .connection-dot {
+    background-color: green;
+}
+
+/* Red when disconnected */
+.wallet-disconnected .connection-dot {
+    background-color: red;
+}
+
+.thirdweb-icon-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+  border-radius: 50%; /* Makes the button circular */
+  height: 24px;
+  width: 24px;
+}
+
+.thirdweb-icon-button:hover {
+  background-color: rgba(100, 100, 100, 0.2); /* Darker grey background on hover */
+}
+
+.custom-transaction-button {
+  text-transform: uppercase;
+  background-color: #2979ff; /* Solid background color */
+  backdrop-filter: blur(3px) saturate(180%); /* Blurred background effect */
+  border-radius: 33px; /* Rounded corners */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Enhanced box shadow */
+  height: 45px; /* Fixed height */
+  color: #fff; /* White text */
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 20px; /* Padding for better feel */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.1s ease-in-out, box-shadow 0.1s ease-in-out;
+  width: 100%;
+  position: relative;
+  border: none;
+  outline: none;
+}
+
+/* Hover effect */
+.custom-transaction-button:hover {
+  background-color: #FC8719; /* Darkened background */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.4); /* More pronounced shadow */
+  transform: translateY(-2px); /* Slightly raised */
+}
+
+/* Active (clicked) state */
+.custom-transaction-button:active {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2), inset 0 2px 4px rgba(0, 0, 0, 0.1); /* Inset shadow */
+  transform: translateY(2px); /* Slightly lowered */
+}
+
+/* Disabled state */
+.custom-transaction-button:disabled {
+  color: rgba(255, 255, 255, 0.3); /* Faded text color */
+  background-color: rgba(255, 255, 255, 0.12); /* Light background */
+  cursor: not-allowed;
+}
+
+.custom-transaction-button-premier {
+  text-transform: none; /* Not forcing uppercase */
+  background: linear-gradient(45deg, #FF8F00 30%, #FFD700 90%);
+  border-radius: 8px;
+  height: 48px;
+  box-shadow: 0 3px 5px 2px rgba(255, 143, 0, 0.3);
+  color: #1A1A1A;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  position: relative;
+  border: none;
+  outline: none;
+}
+
+.custom-transaction-button-premier.approve {
+  background: linear-gradient(45deg, #2E7D32 30%, #4CAF50 90%) !important;
+  box-shadow: 0 3px 5px 2px rgba(46, 125, 50, 0.3) !important;
+}
+
+.custom-transaction-button-premier.reject {
+  background: linear-gradient(45deg, #C62828 30%, #EF5350 90%) !important;
+  box-shadow: 0 3px 5px 2px rgba(198, 40, 40, 0.3) !important;
+}
+
+.custom-transaction-button-premier.approve:hover {
+  background: linear-gradient(45deg, #4CAF50 30%, #66BB6A 90%) !important;
+  box-shadow: 0 6px 10px 4px rgba(46, 125, 50, 0.3) !important;
+}
+
+.custom-transaction-button-premier.reject:hover {
+  background: linear-gradient(45deg, #EF5350 30%, #FF5252 90%) !important;
+  box-shadow: 0 6px 10px 4px rgba(198, 40, 40, 0.3) !important;
+}
+
+.custom-transaction-button-premier:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px 4px rgba(255, 143, 0, 0.3);
+  background: linear-gradient(45deg, #FFD700 30%, #FFA726 90%);
+}
+
+.custom-transaction-button-premier .MuiButton-endIcon {
+  margin-left: 8px; /* Adjust spacing as needed */
+  transition: transform 0.3s ease-in-out;
+}
+
+.custom-transaction-button-premier:hover .MuiButton-endIcon {
+  transform: translateX(4px);
+}
+
+.custom-transaction-button-premier:disabled {
+  background: linear-gradient(45deg, rgba(255, 143, 0, 0.12) 30%, rgba(255, 215, 0, 0.12) 90%);
+  color: rgba(0, 0, 0, 0.26);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+

@@ -1,0 +1,35 @@
+/* CustomToastify.css */
+
+.Toastify__toast {    
+  border-radius: 4px;
+  border: rgba(255, 255, 255, 0.3) solid 1px;
+  padding: 6px 16px;
+  box-shadow: 0px 3px 5px -1px rgba(0,0,0,0.2), 0px 6px 10px 0px rgba(0,0,0,0.14), 0px 1px 18px 0px rgba(0,0,0,0.12);
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  color:#fff;
+  background: #1A202C;
+}
+
+/* .Toastify__toast--default {
+  background: #323232;
+}
+
+.Toastify__toast--info {
+  background: #1976d2;
+}
+
+.Toastify__toast--success {
+  background: #43a047;
+}
+
+.Toastify__toast--warning {
+  background: #ffa000;
+}
+
+.Toastify__toast--error {
+  background: #d32f2f;
+}
+*/
+.Toastify__close-button {
+  color: #fff;
+} 
